@@ -78,7 +78,7 @@ function App() {
             <p>A task management application built with React. Add, edit, complete and organize tasks with ease.</p>
             <p className="project-tech">React · JavaScript · CSS</p>
             <a
-              href="http://localhost:5175"
+              href="http://taskfloe-alpha-cyan.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="primary-btn"
