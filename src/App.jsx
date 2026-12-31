@@ -78,7 +78,7 @@ function App() {
             <p>A task management application built with React. Add, edit, complete and organize tasks with ease.</p>
             <p className="project-tech">React · JavaScript · CSS</p>
             <a
-              href="http://taskfloe-alpha-cyan.vercel.app/"
+              href="http://taskflow-alpha-cyan.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="primary-btn"
@@ -93,7 +93,7 @@ function App() {
             <p>An interactive application for discovering countries, exploring regions and viewing country information.</p>
             <p className="project-tech">React · JavaScript · CSS</p>
             <a
-              href="http://localhost:5173"
+              href="http://country-explorer-liard-three.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="primary-btn"
