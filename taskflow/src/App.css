@@ -1,0 +1,182 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #111318;
+  color: #f4f1eb;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 50px 20px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.header h1 {
+  font-size: 42px;
+  letter-spacing: -2px;
+}
+
+.header h1 span {
+  color: #d6a85c;
+}
+
+.header p {
+  color: #999;
+  margin-top: 10px;
+}
+
+.container {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary div {
+  background: #1c2028;
+  padding: 22px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.summary p {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.summary h2 {
+  margin-top: 10px;
+  font-size: 30px;
+  color: #d6a85c;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #343944;
+  border-radius: 8px;
+  background: #1c2028;
+  color: white;
+  font-size: 15px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 18px;
+  background: #d6a85c;
+  color: #111318;
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters button {
+  background: #252a34;
+  color: #ddd;
+}
+
+.filters button.selected {
+  background: #d6a85c;
+  color: #111318;
+}
+
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: #1c2028;
+  border: 1px solid #303642;
+  border-radius: 10px;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  overflow-wrap: anywhere;
+}
+
+.task-info input {
+  accent-color: #d6a85c;
+}
+
+.done {
+  text-decoration: line-through;
+  color: #777;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.task-actions button:last-child {
+  background: #343944;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  color: #888;
+  padding: 40px;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  margin-top: 60px;
+}
+
+@media (max-width: 600px) {
+  .summary {
+    gap: 8px;
+  }
+
+  .summary div {
+    padding: 15px 8px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
